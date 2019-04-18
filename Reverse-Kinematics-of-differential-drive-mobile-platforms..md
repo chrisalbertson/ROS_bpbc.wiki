@@ -23,3 +23,5 @@ if (fabs(leftDelta - rightDelta) < 1.0e-6) { // basically going straight
     new_heading = boundAngle(heading + wd);
 }
 ```
+
+![](images/diffDriveKinematic.png)
