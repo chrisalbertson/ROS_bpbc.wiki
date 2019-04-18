@@ -1,5 +1,5 @@
-You can search around of the web for this and so many have it wrong or they are using Gazebo simulation.   The information below is from a very helpfullRedit post.   I've copied it here.  (Credit to "Robz" on Redit.)
-answered Jul 31 '13 at 9:52
+You can search around of the web for this and so many have it wrong or they are using Gazebo simulation.   The information below is from a very helpfullRedit post.   I've copied it here.  (Credit to "Robz" on Redit.
+answered Jul 31 '13 at 9:52)
 
 Find the turning radius, calculate the center point of the arc, and then calculate the robot's next point. 
 The turning radius would be infinite if the robot is moving straight, but in the straight case, the math is simple.
