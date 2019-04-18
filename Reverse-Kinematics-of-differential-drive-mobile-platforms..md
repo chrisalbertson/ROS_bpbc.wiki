@@ -4,7 +4,8 @@ answered Jul 31 '13 at 9:52
 Find the turning radius, calculate the center point of the arc, and then calculate the robot's next point. 
 The turning radius would be infinite if the robot is moving straight, but in the straight case, the math is simple.
 ![](images/diffDriveKinematic.png)
-Here's some sample code
+
+Here is some sample code
 
 ```C++
 // leftDelta and rightDelta = distance that the left and right wheel have moved along
