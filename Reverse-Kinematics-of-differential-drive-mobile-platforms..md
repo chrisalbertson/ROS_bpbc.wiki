@@ -3,7 +3,7 @@ answered Jul 31 '13 at 9:52
 
 Find the turning radius, calculate the center point of the arc, and then calculate the robot's next point. 
 The turning radius would be infinite if the robot is moving straight, but in the straight case, the math is simple.
-
+![](images/diffDriveKinematic.png)
 Here's some sample code
 
 ```C++
@@ -23,5 +23,3 @@ if (fabs(leftDelta - rightDelta) < 1.0e-6) { // basically going straight
     new_heading = boundAngle(heading + wd);
 }
 ```
-
-![](images/diffDriveKinematic.png)
